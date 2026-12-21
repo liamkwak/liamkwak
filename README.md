@@ -1,7 +1,7 @@
 # About Me 👋
-Hi, I'm Liam, a computational biophysicist working at the intersection of molecular simulation and drug discovery. More specifically, I use **molecular dynamics (MD) simulations to understand how flexible and disordered proteins move, and how small molecules bind to them**. My research spans intrinsically disordered proteins (IDPs), G protein-coupled receptors (GPCRs), enhanced sampling, force field development, and computer-aided drug design.
+Hi, I'm Liam, a computational biophysicist working at the intersection of molecular simulation and machine learning. Specifically, I use **molecular dynamics (MD) simulations to understand the conformational ensembles of highly flexible and disordered proteins, and to apply this knowledge to develop new therapeutics that target them**. My research spans intrinsically disordered proteins (IDPs), G protein-coupled receptors (GPCRs), force field development for disordered proteins, and computer-aided drug design.
 
-I am a Postbaccalaureate Fellow in the Department of Chemistry at Pomona College, working with Dr. Roberto A. Garza-López. I'd love to connect if you have similar interests (`liam.kwak at pomona dot edu`)!
+I am a Postbaccalaureate Fellow in the Department of Chemistry at Pomona College, working with Dr. Roberto A. Garza-López. I'd love to connect if you share similar interests (liam.kwak@pomona.edu)!
 
 See summary of research and projects below ⬇️.
 
