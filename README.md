@@ -1,7 +1,7 @@
 # About Me 👋
 Hi, I'm Liam, a computational biophysicist working at the intersection of molecular simulation and machine learning. Specifically, I use **molecular dynamics (MD) simulations to understand the conformational ensembles of highly flexible and disordered proteins, and to apply this knowledge to develop new therapeutics that target them**. My research spans intrinsically disordered proteins (IDPs), G protein-coupled receptors (GPCRs), force field development for disordered proteins, and computer-aided drug design.
 
-I'm a postbaccalaureate fellow in the Department of Chemistry at Pomona College, working with Dr. Roberto A. Garza-López. I'd love to connect if you share similar interests (liam.kwak@pomona.edu)! I'm also the CEO/CSO and founder of Atomix Labs, a nonprofit research organization that brings together undergraduate and high school students interested in using molecular simulations to understand human biology and disease.
+I'm a postbaccalaureate fellow in the Department of Chemistry at Pomona College, working with Dr. Roberto A. Garza-López. I'm also the CEO/CSO and founder of Atomix Labs, a nonprofit research organization that brings together undergraduate and high school students interested in using molecular simulations to understand human biology and disease. I'd love to connect if you share similar interests (liam.kwak@pomona.edu)!
 
 See summary of research and projects below ⬇️.
 
