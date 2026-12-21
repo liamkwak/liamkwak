@@ -5,7 +5,7 @@ I am a Postbaccalaureate Fellow in the Department of Chemistry at Pomona College
 
 See summary of research and projects below ⬇️.
 
-# Research
+# Research 🔬
 
 ## Conformational dynamics and disorder of HPV-16 E6
 E6 is an oncoprotein from human papillomavirus type 16 (HPV-16), and a major driver of cervical and head-and-neck cancers. Crystal structures show E6 in one well-defined shape, usually bound to a partner protein. In solution, however, parts of E6 are flexible or disordered, and these regions are hard to see with experiments alone. This matters for drug design, because a binding pocket that looks open in a crystal may be closed most of the time in the cell.
