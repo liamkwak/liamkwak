@@ -55,12 +55,6 @@ GiWat is a Python tool that predicts where internal waters belong in a G protein
 
 [Code](https://github.com/liamkwak/GiWat)
 
-# Tools
-
-- **Simulation and modeling:** GROMACS, Desmond, Schrödinger Maestro (FEP+), ORCA, Gaussian, MDAnalysis, deeptime, CryoSPARC
-- **Methods:** MD, enhanced sampling (metadynamics), Markov state models, FEP, DFT, QM/MM, virtual screening
-- **Programming:** Python, Linux, Git, Jupyter
-
 ---
 
 Last updated: December 2026
