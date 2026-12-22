@@ -24,7 +24,7 @@ I used all-atom MD and enhanced sampling simulations to study how allosteric mod
 ## Multivalent binding mechanism of LRP1-fibrinogen interactions revealed by QCM-D and molecular dynamics
 Fibrinogen is a blood plasma protein that is essential for clotting, and its levels rise during systemic inflammation. Low-density lipoprotein receptor-related protein 1 (LRP1) is a cell-surface receptor that removes many proteins from circulation. Earlier work showed that LRP1 binds fibrinogen, which suggests that it may help control fibrinogen levels. However, the strength and structural basis of this interaction were not well defined.
 
-Using molecular dynamics simulations, I found that LRP1 engages four distinct sites on fibrinogen through a combination of electrostatic, hydrophobic, and cation-π interactions. This multivalent interface extends the canonical pattern of LRP1-ligand recognition. Quartz crystal microbalance with dissipation monitoring (QCM-D) experiments showed that the binding is specific and moderately strong, with a dissociation constant on the order of 100 nM. Together, these results provide a mechanistic basis for how LRP1 could clear fibrinogen during inflammation.
+Using molecular dynamics simulations, I found that LRP1 engages four distinct sites on fibrinogen through a combination of electrostatic, hydrophobic, and cation-π interactions. This multivalent interface extends the canonical pattern of LRP1-ligand recognition. Quartz crystal microbalance with dissipation monitoring (QCM-D) experiments, performed by a collaborator, showed that the binding is specific and moderately strong, with a dissociation constant on the order of 100 nM. Together, these results provide a mechanistic basis for how LRP1 could clear fibrinogen during inflammation.
 
 [Paper](https://doi.org/10.1016/j.bpj.2026.01.008)
 
@@ -37,10 +37,12 @@ With collaborators, I used virtual screening, docking, MD and free energy pertur
 - Inhibitors of cycloguanil-resistant *Plasmodium falciparum* dihydrofolate reductase (malaria). [Preprint](https://doi.org/10.26434/chemrxiv.15011956/v1)
 - Copper(II) inhibition of the SARS-CoV-2 main protease. [Paper](https://doi.org/10.1002/ntls.70012)
 
-## Protein–protein and protein–ligand binding: simulation meets experiment
-In collaboration with the Johal group at Pomona College, I combined MD simulations with quartz crystal microbalance (QCM-D) measurements to explain binding:
-- The multivalent binding mechanism of LRP1 to fibrinogen. [Paper](https://doi.org/10.1016/j.bpj.2026.01.008)
-- Flavonoid binding to tyrosinase. [Paper](https://doi.org/10.1021/acs.langmuir.6c04466)
+## Quantitative Analysis of Flavonoid Binding to Tyrosinase by Quartz Crystal Microbalance and Molecular Dynamics
+Tyrosinase is a copper-containing enzyme that catalyzes the rate-limiting steps of melanin production, which makes it a therapeutic target for hyperpigmentation disorders. Flavonoids are natural polyphenols that inhibit tyrosinase, but the molecular basis of their binding is not fully understood.
+
+In this collaborative study, we combined QCM-D experiments with all-atom molecular dynamics simulations to compare how three water-soluble flavonoids, epicatechin, taxifolin, and rutin, bind to tyrosinase. In the QCM-D measurements, epicatechin showed approximately 4-fold weaker apparent affinity than taxifolin and rutin. The simulations suggest why: taxifolin and rutin have a rigid, preorganized core that keeps them in persistent contact with the active site near the catalytic copper center, while the more flexible epicatechin holds these contacts less consistently. These findings offer a framework for designing better tyrosinase inhibitors.
+
+[Paper](https://doi.org/10.1021/acs.langmuir.6c04466)
 
 # Tools
 
