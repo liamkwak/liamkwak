@@ -31,18 +31,18 @@ Using molecular dynamics simulations, I found that LRP1 engages four distinct si
 ## Small molecule binding to intrinsically disordered proteins (ongoing)
 Most drug design assumes a stable binding pocket. IDPs have no single structure, yet some small molecules still bind them, for example to NUPR1 in pancreatic cancer. I am using enhanced sampling MD to describe how these molecules bind to a moving target. I am also developing an explicitly polarizable force field for IDP simulations, and a pipeline that validates IDP ensembles against experimental data (NMR, SAXS) and reweights them by maximum entropy.
 
-## Computer-aided drug design
-With collaborators, I used virtual screening, docking, MD and free energy perturbation (FEP) to look for new inhibitors of disease targets:
-- A dihydrobenzo[h]quinazoline scaffold that targets HPV-16 E6. [Preprint](https://doi.org/10.26434/chemrxiv-2026-64n5z/v2)
-- Inhibitors of cycloguanil-resistant *Plasmodium falciparum* dihydrofolate reductase (malaria). [Preprint](https://doi.org/10.26434/chemrxiv.15011956/v1)
-- Copper(II) inhibition of the SARS-CoV-2 main protease. [Paper](https://doi.org/10.1002/ntls.70012)
-
 ## Quantitative Analysis of Flavonoid Binding to Tyrosinase by Quartz Crystal Microbalance and Molecular Dynamics
 Tyrosinase is a copper-containing enzyme that catalyzes the rate-limiting steps of melanin production, which makes it a therapeutic target for hyperpigmentation disorders. Flavonoids are natural polyphenols that inhibit tyrosinase, but the molecular basis of their binding is not fully understood.
 
 In this collaborative study, we combined QCM-D experiments with all-atom molecular dynamics simulations to compare how three water-soluble flavonoids, epicatechin, taxifolin, and rutin, bind to tyrosinase. In the QCM-D measurements, epicatechin showed approximately 4-fold weaker apparent affinity than taxifolin and rutin. The simulations suggest why: taxifolin and rutin have a rigid, preorganized core that keeps them in persistent contact with the active site near the catalytic copper center, while the more flexible epicatechin holds these contacts less consistently. These findings offer a framework for designing better tyrosinase inhibitors.
 
 [Paper](https://doi.org/10.1021/acs.langmuir.6c04466)
+
+## Computer-aided drug design
+With collaborators, I used virtual screening, docking, MD and free energy perturbation (FEP) to look for new inhibitors of disease targets:
+- A dihydrobenzo[h]quinazoline scaffold that targets HPV-16 E6. [Preprint](https://doi.org/10.26434/chemrxiv-2026-64n5z/v2)
+- Inhibitors of cycloguanil-resistant *Plasmodium falciparum* dihydrofolate reductase (malaria). [Preprint](https://doi.org/10.26434/chemrxiv.15011956/v1)
+- Copper(II) inhibition of the SARS-CoV-2 main protease. [Paper](https://doi.org/10.1002/ntls.70012)
 
 # Tools
 
