@@ -43,10 +43,10 @@ In this collaborative study, we combined QCM-D experiments with all-atom molecul
 ## Computer-aided drug design
 Discovering a new drug is slow and expensive, in part because the number of possible drug-like molecules is far larger than any laboratory could make and test. Computer-aided drug design (CADD) uses computational models to predict which molecules are most likely to bind a disease target. In structure-based virtual screening, large libraries of compounds are docked into the three-dimensional structure of a target protein and ranked by how well they are predicted to bind. Researchers can then focus experiments on a small set of promising candidates instead of testing every compound, which can greatly accelerate the early stages of drug discovery. Molecular dynamics simulations add a further check by testing whether a predicted binding pose stays stable as the protein moves.
 
-Using structure-based virtual screening and molecular dynamics simulations, I uncovered potential new inhibitors of diverse disease targets:
+Using structure-based virtual screening and molecular dynamics simulations, my collaborators and I uncovered potential new inhibitors of diverse disease targets:
 - A dihydrobenzo[h]quinazoline scaffold that targets HPV-16 E6. [Preprint](https://doi.org/10.26434/chemrxiv-2026-64n5z/v2)
 - Inhibitors of cycloguanil-resistant *Plasmodium falciparum* dihydrofolate reductase (malaria). [Preprint](https://doi.org/10.26434/chemrxiv.15011956/v1)
-- Copper(II) inhibition of the SARS-CoV-2 main protease. [Paper](https://doi.org/10.1002/ntls.70012)
+- Copper(II) Schiff-base chelates that target the SARS-CoV-2 main protease. [Paper](https://doi.org/10.1002/ntls.70012)
 
 # Projects
 
