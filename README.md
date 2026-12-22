@@ -29,7 +29,7 @@ Using molecular dynamics simulations, I found that LRP1 engages four distinct si
 [Paper](https://doi.org/10.1016/j.bpj.2026.01.008)
 
 ## Small molecule binding to intrinsically disordered proteins
-Most drug design assumes a stable binding pocket. IDPs have no single structure, yet some small molecules still bind them, for example to NUPR1 in pancreatic cancer. I am using enhanced sampling MD to describe how these molecules bind to a moving target. I am also developing an explicitly polarizable force field for IDP simulations, and a pipeline that validates IDP ensembles against experimental data (NMR, SAXS) and reweights them by maximum entropy.
+Most drug design assumes a stable binding pocket. IDPs have no single structure, yet some small molecules still bind them, for example to NUPR1 in pancreatic cancer. I am using enhanced sampling MD to describe how these molecules bind to a moving target.
 
 ## Quantitative Analysis of Flavonoid Binding to Tyrosinase by Quartz Crystal Microbalance and Molecular Dynamics
 Tyrosinase is a copper-containing enzyme that catalyzes the rate-limiting steps of melanin production, which makes it a therapeutic target for hyperpigmentation disorders. Flavonoids are natural polyphenols that inhibit tyrosinase, but the molecular basis of their binding is not fully understood.
