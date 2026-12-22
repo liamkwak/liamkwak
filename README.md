@@ -10,7 +10,7 @@ See summary of research and projects below ⬇️.
 ## Conformational dynamics and disorder of HPV-16 E6
 E6 is an oncoprotein from human papillomavirus type 16 (HPV-16), and a major driver of cervical and head-and-neck cancers. Crystal structures show E6 in one well-defined shape, usually bound to a partner protein. In solution, however, parts of E6 are flexible or disordered, and these regions are hard to see with experiments alone. This matters for drug design, because a binding pocket that looks open in a crystal may be closed most of the time in the cell.
 
-I ran microsecond-scale unbiased MD simulations (3 × 10 µs and 1 × 5 µs) and well-tempered metadynamics of partner-free E6. I then described the conformational landscape with Markov state models, ELViM projections and comparison to a BioEmu generative ensemble, and checked the simulations against NMR chemical shifts. Together, these show which regions of E6 are ordered, which are disordered, and how the shape of the LxxLL-binding pocket changes over time.
+Using all-atom molecular dynamics and well-tempered metadynamics simulations, I found that E6's interdomain linker and C-terminus are intrinsically disordered regions that spontaneously unfold on the microsecond timescale. We then used Markov state modeling and BioEmu, a neural network–based model that predicts equilibrium protein structure ensembles, to describe the kinetics and dynamics behind these conformational transitions.
 
 [Code](https://github.com/liamkwak/Kwak_Conformational_Dynamics_HPV16E6_2026) | [Paper](https://doi.org/10.1021/acs.jpcb.6c04908) | [Trajectories](https://doi.org/10.5281/zenodo.23779443)
 
