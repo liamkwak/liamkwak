@@ -14,7 +14,7 @@ Using all-atom molecular dynamics and well-tempered metadynamics simulations, I 
 
 [Code](https://github.com/liamkwak/Kwak_Conformational_Dynamics_HPV16E6_2026) | [Paper](https://doi.org/10.1021/acs.jpcb.6c04908) | [Trajectories](https://doi.org/10.5281/zenodo.23779443)
 
-## Mechanistic basis of μ-opioid receptor allosteric modulation
+## Structural dynamics of μ-opioid receptor allosteric modulation
 The μ-opioid receptor (MOR) is the GPCR targeted by morphine and fentanyl. Positive and negative allosteric modulators bind away from the orthosteric site and tune how the receptor responds to its ligands. They are a promising route to safer analgesics, but how they change receptor signaling at the atomic level is not well understood.
 
 I used all-atom MD and enhanced sampling simulations to study how allosteric modulators change the receptor's conformational dynamics and coupling to cytoplasmic G protein transducers. This work was my senior thesis, which received Distinction in the Senior Exercise, and I presented it at ACS Spring 2026.
