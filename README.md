@@ -17,7 +17,7 @@ Using all-atom molecular dynamics and well-tempered metadynamics simulations, I 
 ## Mechanistic basis of μ-opioid receptor allosteric modulation
 The μ-opioid receptor (MOR) is the GPCR targeted by morphine and fentanyl. Positive and negative allosteric modulators bind away from the orthosteric site and tune how the receptor responds to its ligands. They are a promising route to safer analgesics, but how they change receptor signaling at the atomic level is not well understood.
 
-I used enhanced sampling MD simulations of membrane-embedded MOR to study how allosteric modulators change the receptor's behavior. The analysis tracks ligand–residue interactions, activation microswitches, water in the receptor core, and Na⁺ occupancy at the conserved allosteric sodium site. This work was my senior thesis, which received Distinction in the Senior Exercise, and I presented it at ACS Spring 2026.
+I used all-atom MD and enhanced sampling simulations to study how allosteric modulators change the receptor's conformational dynamics and coupling to cytoplasmic G protein transducers. This work was my senior thesis, which received Distinction in the Senior Exercise, and I presented it at ACS Spring 2026.
 
 [Preprint](https://doi.org/10.26434/chemrxiv.15010296/v1)
 
