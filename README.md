@@ -21,7 +21,7 @@ I used all-atom MD and enhanced sampling simulations to study how allosteric mod
 
 [Preprint](https://doi.org/10.26434/chemrxiv.15010296/v1)
 
-## Multivalent binding mechanism of LRP1-fibrinogen interactions revealed by QCM-D and molecular dynamics
+## Molecular and kinetic basis of LRP1 and fibrinogen binding
 Fibrinogen is a blood plasma protein that is essential for clotting, and its levels rise during systemic inflammation. Low-density lipoprotein receptor-related protein 1 (LRP1) is a cell-surface receptor that removes many proteins from circulation. Earlier work showed that LRP1 binds fibrinogen, which suggests that it may help control fibrinogen levels. However, the strength and structural basis of this interaction were not well defined.
 
 Using molecular dynamics simulations, I found that LRP1 engages four distinct sites on fibrinogen through a combination of electrostatic, hydrophobic, and cation-π interactions. This multivalent interface extends the canonical pattern of LRP1-ligand recognition. Quartz crystal microbalance with dissipation monitoring (QCM-D) experiments, performed by a collaborator, showed that the binding is specific and moderately strong, with a dissociation constant on the order of 100 nM. Together, these results provide a mechanistic basis for how LRP1 could clear fibrinogen during inflammation.
