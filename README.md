@@ -57,6 +57,13 @@ GiWat is a Python tool that predicts where internal waters belong in a G protein
 
 [Code](https://github.com/liamkwak/GiWat)
 
+## DisoLig: ligand parameters for simulating small molecule binding to disordered proteins
+In an MD simulation, a force field describes how atoms interact. Force fields for proteins are developed separately from those for small molecules, which usually assign parameters to a new ligand by analogy to known chemistry. Small molecules tend to bind IDPs through weak, transient contacts, so errors in the ligand parameters can affect which interactions a simulation predicts.
+
+DisoLig is a Python tool that uses quantum mechanical (QM) calculations to refine the parameters of a small molecule for these simulations. The user provides a molecule and selects a protein force field, such as a99SB-disp or CHARMM36m. DisoLig then chooses a compatible ligand force field (GAFF2 or CGenFF) and water model. Starting from the standard parameters, it fits the partial charges, bonds, angles, and torsions to QM reference data, and keeps a bonded or torsion fit only if it agrees better with that data than the starting model. The output is a set of ligand parameters, with a record of each fit, for the user to review and test before running protein simulations. The fitting sequence follows the approach of [Heller et al.](https://doi.org/10.1126/sciadv.abb5924), who studied small molecule binding to disordered amyloid-β.
+
+[Code](https://github.com/liamkwak/DisoLig)
+
 ---
 
 Last updated: December 2026
