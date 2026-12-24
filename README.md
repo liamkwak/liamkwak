@@ -3,7 +3,7 @@ Hi, I'm Liam, a computational biophysicist working at the intersection of molecu
 
 I'm a postbaccalaureate fellow in the Department of Chemistry at Pomona College, working with Dr. Roberto A. Garza-López. I'm also the CEO/CSO and founder of Atomix Labs, a nonprofit research organization that brings together undergraduate and high school students interested in using molecular simulations to understand human biology and disease. I'd love to connect if you share similar interests (liam.kwak@pomona.edu)!
 
-See summary of research and projects below ⬇️.
+See [CV here](https://github.com/liamkwak/liamkwak/blob/main/Liam_Kwak_CV.pdf) | See summary of research and projects below ⬇️.
 
 # Research 🔬
 
