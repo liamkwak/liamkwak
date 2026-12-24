@@ -53,7 +53,7 @@ Using structure-based virtual screening and molecular dynamics simulations, my c
 ## GiWat: finding conserved internal water sites in G proteins
 Water molecules buried inside a protein can form hydrogen bonds that help hold its structure together. Many experimental structures do not resolve these waters, so they can be missing from the starting model of an MD simulation.
 
-GiWat is a Python tool that predicts where internal waters belong in a G protein structure. It takes the waters observed in experimental reference structures and transfers them into a target structure by superposing the protein backbone around each water. It keeps the sites that recur across references, then checks each one for polar contacts, steric clashes, and shielding from bulk solvent. The included reference set focuses on the Gαᵢ₁β₁γ₂ heterotrimer, and users can extend it with their own structures. The output is a set of water positions that can be opened in a molecular viewer, with a table of the evidence behind each site. The approach is inspired by [HomolWat](https://doi.org/10.1093/nar/gkaa440).
+GiWat is a Python tool that predicts where internal waters belong in a G protein structure. It takes the waters observed in experimental reference structures and transfers them into a target structure by superposing the protein backbone around each water. It keeps the sites that recur across references, then checks each one for polar contacts, steric clashes, and shielding from bulk solvent. The included reference set focuses on the Gαᵢ₁β₁γ₂ heterotrimer, and users can extend it with their own structures. The output is a set of water positions that can be opened in a molecular viewer, with a table of the evidence behind each site.
 
 [Code](https://github.com/liamkwak/GiWat)
 
